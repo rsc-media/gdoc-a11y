@@ -1,3 +1,8 @@
 node_modules/
 dist/
 package-lock.json
+# Served as-is: the GitHub Pages site (Jekyll/Liquid) and Google's site-verification tokens.
+docs/_config.yml
+docs/_layouts/
+docs/assets/
+google*.html
