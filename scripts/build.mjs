@@ -54,7 +54,7 @@ const client = await build({
 const css = await readFile('src/sidebar/sidebar.css', 'utf8');
 const template = await readFile('src/sidebar/sidebar.html', 'utf8');
 const rawJs = client.outputFiles[0].text;
-if (/[^\x00-\x7f]/.test(rawJs)) {
+if (/[\u0080-\uffff]/.test(rawJs)) {
   throw new Error('sidebar bundle contains non-ASCII characters — HtmlService will corrupt it');
 }
 if (rawJs.includes('//')) {
